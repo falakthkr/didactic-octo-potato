@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Collaborative Note-Taking App (Bloq)
 
-## Getting Started
+A premium, real-time collaborative note-taking experience built with **Next.js 15**, **HeroUI**, and **Tiptap**.
 
-First, run the development server:
+![Bloq Preview](https://via.placeholder.com/1200x600?text=Bloq+App+Preview)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Key Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 💎 Premium User Experience
+- **Glassmorphism Design**: Modern, translucent UI elements with background blurs.
+- **Fluid Animations**: Smooth transitions using `framer-motion` for list items and interactions.
+- **Floating Toolbar**: Context-aware editor toolbar that appears on hover, keeping the interface clean.
+- **Interactive Sidebar**: Collapsible navigation with search, active states, and user profile.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 📝 Powerful Editing
+- **Rich Text Support**: Full markdown-like capabilities (Bold, Italic, Headings, Lists, Code, Quotes).
+- **Prose Typography**: Carefully calibrated typography for optimal readability (`prose-lg`).
+- **Real-time Sync**: Instant updates across tabs/windows simulating WebSocket behavior via `localStorage` events.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 🛡️ Robust Architecture
+- **Version History**: Automatic and manual versioning with a dedicated "Time Machine" drawer to restore past states.
+- **Auto-Saving**: Visual indicators for saving status ("Saving...", "Saved to cloud").
+- **Mock Collaboration**: UI elements showing "Active Users" to demonstrate how the app would look in a team setting.
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework**: [Next.js 15](https://nextjs.org/) (App Router)
+- **UI System**: [HeroUI](https://heroui.com/) + Tailwind CSS v4
+- **Editor Engine**: [Tiptap](https://tiptap.dev/) (Headless ProseMirror)
+- **Motion**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **State**: React Hooks + LocalStorage Persistence
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🏃‍♂️ Getting Started
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. **Install Dependencies**:
+   ```bash
+   npm install
+   ```
+2. **Run Development Server**:
+   ```bash
+   npm run dev
+   ```
+3. **Open Application**:
+   Visit [http://localhost:3000](http://localhost:3000)
 
-## Deploy on Vercel
+## 🎨 Design Philosophy
+The generic "todo-list" style was rejected in favor of a **"Productivity OS"** feel. We prioritized:
+- **Focus**: The editor is the hero; chrome recedes when not needed.
+- **Feedback**: Every action has a reaction (hover states, saving indicators).
+- **Aesthetics**: Using `Inter` font stack and carefully selected spacing/colors for a professional look.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📦 Deployment
+Ready for Vercel. Just push and deploy.
